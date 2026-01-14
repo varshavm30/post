@@ -1,5 +1,12 @@
 <div class="card mb-4 h-100">
+    <div class="card-header">
+          {{postObj.title}}
+    </div>
     <div class="card-body">
-        {{postObj.title}}
+       {{postObj.body}}
+    </div>
+    <div class="card-footer d-flex justify-content-between">
+        <button class="btn btn-primary">edit</button>
+        <button class="btn btn-danger">delete</button>
     </div>
 </div>
